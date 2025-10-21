@@ -1,0 +1,10 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Local environment
+.env
+
+# macOS / system files
+.DS_Store
