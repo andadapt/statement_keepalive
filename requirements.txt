@@ -1,3 +1,5 @@
+keeps some stuff alive 
+
 supabase
 faker
 python-dotenv
